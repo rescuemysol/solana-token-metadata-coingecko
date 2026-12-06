@@ -1,0 +1,39 @@
+{
+  "name": "solana-token-metadata-coingecko",
+  "version": "1.0.0",
+  "description": "Solana token metadata (name, symbol, logo) batch resolver powered by CoinGecko's public GeckoTerminal API.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "solana",
+    "coingecko",
+    "geckoterminal",
+    "token-metadata",
+    "spl-token",
+    "token-2022",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
